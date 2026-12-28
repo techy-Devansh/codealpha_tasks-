@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Image Gallery</title>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@600&family=Outfit:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div>
+      <h1>Field Notes</h1>
+      <p>Forests, cities and open water</p>
+    </div>
+    <nav id="filters" aria-label="Filter images">
+      <button data-filter="all" class="active" aria-pressed="true">All</button>
+      <button data-filter="nature" aria-pressed="false">Nature</button>
+      <button data-filter="city" aria-pressed="false">City</button>
+      <button data-filter="ocean" aria-pressed="false">Ocean</button>
+    </nav>
+  </header>
+
+  <main id="gallery"></main>
+
+  <dialog id="lightbox">
+    <button id="close" aria-label="Close">✕</button>
+    <button id="prev" aria-label="Previous image">‹</button>
+    <figure>
+      <img id="big" src="" alt="">
+      <figcaption id="caption"></figcaption>
+    </figure>
+    <button id="next" aria-label="Next image">›</button>
+  </dialog>
+
+  <script src="script.js"></script>
+</body>
+</html>
